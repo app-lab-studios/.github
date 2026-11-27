@@ -12,4 +12,4 @@ An all-in-one productivity app featuring a calculator, timer, stopwatch, documen
 
 Snakes & Ladders is a fun, interactive board game for 1–4 players, featuring local multiplayer, classic snakes-and-ladders gameplay, and a race to reach square 100. Roll the dice, climb ladders, dodge snakes, and win!
 
-[Launch Game](https://snakes-ladder-board.base44.app/)
+[Launch Productivity Game](https://snakes-ladder-board.base44.app/)
