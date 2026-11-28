@@ -12,4 +12,12 @@ An all-in-one productivity app featuring a calculator, timer, stopwatch, documen
 
 Snakes & Ladders is a fun, interactive board game for 1–4 players, featuring local multiplayer, classic snakes-and-ladders gameplay, and a race to reach square 100. Roll the dice, climb ladders, dodge snakes, and win!
 
-[Launch Productivity Game](https://snakes-ladder-board.base44.app/)
+[Play Snakes & Ladders](https://snakes-ladder-board.base44.app/)
+
+Nexus Chess is a modern, responsive chess game within the Nexus ecosystem, featuring three CPU difficulty levels powered by Stockfish, local two-player gameplay, and customizable chessboards. Designed for seamless gameplay across devices without external AI APIs or paid integrations.
+
+[Play Chess](https://nexus-play-chess.base44.app)
+
+Rune Clash is a 2D pixel-art fantasy fighting RPG featuring Warriors, Mages, and Archers, unique abilities, customizable battle arenas, and exciting best-of-three PvP battles. Challenge friends in local multiplayer, master your combat skills, and fight for victory!
+
+[Play Rune Clash](https://rune-clash.base44.app/)
