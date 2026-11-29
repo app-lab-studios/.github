@@ -21,3 +21,7 @@ Nexus Chess is a modern, responsive chess game within the Nexus ecosystem, featu
 Rune Clash is a 2D pixel-art fantasy fighting RPG featuring Warriors, Mages, and Archers, unique abilities, customizable battle arenas, and exciting best-of-three PvP battles. Challenge friends in local multiplayer, master your combat skills, and fight for victory!
 
 [Play Rune Clash](https://rune-clash.base44.app/)
+
+Astroid Dodge is a fast-paced 3D space arcade game where players pilot rockets through dangerous asteroid fields, dodge obstacles, and blast asteroids with lasers. Survive challenging levels, earn points, beat your high score, and unlock new pilots and rocket customizations!
+
+[Play Astroid Dodge](https://sly-build-dim-craft.base44.app/)
