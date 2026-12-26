@@ -8,7 +8,7 @@ An all-in-one productivity app featuring a calculator, timer, stopwatch, documen
 
 [Launch Toolbox [v1.0.0]](https://claude.ai/artifact/Ly2S7DaMrVDenwRcMMgXUN)
 
-## Games & Productivity
+## Games
 
 Snakes & Ladders is a fun, interactive board game for 1–4 players, featuring local multiplayer, classic snakes-and-ladders gameplay, and a race to reach square 100. Roll the dice, climb ladders, dodge snakes, and win!
 
